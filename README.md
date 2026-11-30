@@ -40,6 +40,8 @@ dependencies {
 }
 ```
 
+See our discord server for help! https://discord.gg/gDXpCPS7Tr
+
 2. Check out the Examples module and run a simulation on your code like [SimulateCodeBloodedDecode](https://github.com/jjophoven/FTCodeSim/blob/master/Examples/src/test/java/SimulateCodeBloodedDecode.java)
 3. Once your code is running and you see the Driver Station Window, open  [Advantage Scope](https://github.com/Mechanical-Advantage/AdvantageScope/releases/tag/v26.0.2) and `Connect to Simulator` -> `RLOG Server`
 
